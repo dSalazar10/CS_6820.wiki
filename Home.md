@@ -127,3 +127,5 @@ Its important to know as much as possible how models are to be consumed
   <li>How fast the model is in making predictions</li>
   <li>How scalable the models is (building and predicting)</li>
 </ol>
+
+(Info collected from Microsoft Azure Machine Learning Presentation)
