@@ -54,6 +54,7 @@ We have our data, an idea of the models we want to build, we completed part 1 an
 <h2>What is a model?</h2>
 At a high level, a model is a simplification of something more complex.
 "All models are wrong, but some are useful." - statistics mantra
+
 A machine learning algorithm uses data to automatically learn the rules. It simplifies the complexities of the data into relationships described by the rules. A predictive model is an algorithm that learns the prediction rules.
 <h2>What is a good predictive model?</h2>
 Specifics of the model itself
