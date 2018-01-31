@@ -94,7 +94,7 @@ Complexity can also refer to choosing a more complex algorithm, which is general
 
 
 <h1>Part 3: Deploying Models</h1>
-We have a model and we are ready to use it.
+We have a model and we are ready to use it. Will it be hidden and protected (Train Crash Prevention) or open to the general public (Web API)?
 <h2>Model consumption</h2>
 Its important to know as much as possible how models are to be consumed
 <ol>
